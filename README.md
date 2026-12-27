@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
+| [3894-traffic-signal-color](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->

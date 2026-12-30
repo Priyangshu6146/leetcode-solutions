@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0344-reverse-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0001-two-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -51,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/3894-traffic-signal-color) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Priyangshu6146/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
